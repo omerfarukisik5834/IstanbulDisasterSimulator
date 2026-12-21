@@ -1,0 +1,18 @@
+[
+  {
+    "Id": 101,
+    "FirstName": "\u00F6mer",
+    "LastName": "ilk",
+    "Description": "d",
+    "Lat": 41.015570558807944,
+    "Lng": 29.12681579589844,
+    "Address": "\u0130stanbul",
+    "NearestNodeId": "8169",
+    "Urgency": 3,
+    "CreatedAtUtc": "2026-12-21T19:16:32.8332707Z",
+    "CompletedAtUtc": null,
+    "Status": 1,
+    "AssignedAmbulanceId": 4,
+    "RecommendedHospitalId": 4
+  }
+]

@@ -1,0 +1,305 @@
+{
+  "Hospitals": [
+    {
+      "Id": 1,
+      "Name": "Göztepe Prof. Dr. Süleyman Yalçın Şehir Hastanesi",
+      "Lat": 40.9854,
+      "Lng": 29.0558,
+      "Address": "Kadıköy",
+      "NodeId": "N1",
+      "IsOpen": true,
+      "TotalCapacity": 200,
+      "OccupiedBeds": 140
+    },
+    {
+      "Id": 2,
+      "Name": "Haydarpaşa Numune Eğitim ve Araştırma Hastanesi",
+      "Lat": 41.0005,
+      "Lng": 29.0209,
+      "Address": "Üsküdar",
+      "NodeId": "N4",
+      "IsOpen": true,
+      "TotalCapacity": 180,
+      "OccupiedBeds": 130
+    },
+    {
+      "Id": 3,
+      "Name": "Fatih Sultan Mehmet Eğitim ve Araştırma Hastanesi",
+      "Lat": 40.9672,
+      "Lng": 29.1042,
+      "Address": "Ataşehir",
+      "NodeId": "N2",
+      "IsOpen": true,
+      "TotalCapacity": 190,
+      "OccupiedBeds": 120
+    },
+    {
+      "Id": 4,
+      "Name": "Ümraniye Eğitim ve Araştırma Hastanesi",
+      "Lat": 41.0242,
+      "Lng": 29.0921,
+      "Address": "Ümraniye",
+      "NodeId": "N3",
+      "IsOpen": true,
+      "TotalCapacity": 210,
+      "OccupiedBeds": 165
+    },
+    {
+      "Id": 5,
+      "Name": "Kartal Dr. Lütfi Kırdar Şehir Hastanesi",
+      "Lat": 40.9167,
+      "Lng": 29.1749,
+      "Address": "Kartal",
+      "NodeId": "N6",
+      "IsOpen": true,
+      "TotalCapacity": 240,
+      "OccupiedBeds": 170
+    },
+    {
+      "Id": 6,
+      "Name": "Marmara Üniversitesi Pendik Eğitim ve Araştırma Hastanesi",
+      "Lat": 40.8878,
+      "Lng": 29.2611,
+      "Address": "Pendik",
+      "NodeId": "N7",
+      "IsOpen": true,
+      "TotalCapacity": 200,
+      "OccupiedBeds": 150
+    },
+    {
+      "Id": 7,
+      "Name": "Sancaktepe Şehit Prof. Dr. İlhan Varank EAH",
+      "Lat": 41.0049,
+      "Lng": 29.2104,
+      "Address": "Sancaktepe",
+      "NodeId": "N8",
+      "IsOpen": true,
+      "TotalCapacity": 190,
+      "OccupiedBeds": 115
+    },
+    {
+      "Id": 8,
+      "Name": "Süreyyapaşa Göğüs Hastalıkları ve Göğüs Cerrahisi EAH",
+      "Lat": 40.9412,
+      "Lng": 29.1476,
+      "Address": "Maltepe",
+      "NodeId": "N5",
+      "IsOpen": true,
+      "TotalCapacity": 150,
+      "OccupiedBeds": 100
+    },
+    {
+      "Id": 9,
+      "Name": "Tuzla Devlet Hastanesi",
+      "Lat": 40.8384,
+      "Lng": 29.3022,
+      "Address": "Tuzla",
+      "NodeId": "N9",
+      "IsOpen": true,
+      "TotalCapacity": 140,
+      "OccupiedBeds": 95
+    },
+    {
+      "Id": 10,
+      "Name": "Başakşehir Çam ve Sakura Şehir Hastanesi",
+      "Lat": 41.1066,
+      "Lng": 28.7755,
+      "Address": "Başakşehir",
+      "NodeId": "N14",
+      "IsOpen": true,
+      "TotalCapacity": 350,
+      "OccupiedBeds": 220
+    },
+    {
+      "Id": 11,
+      "Name": "İstanbul Tıp Fakültesi Hastanesi (Çapa)",
+      "Lat": 41.019,
+      "Lng": 28.934,
+      "Address": "Fatih",
+      "NodeId": "N12",
+      "IsOpen": true,
+      "TotalCapacity": 220,
+      "OccupiedBeds": 180
+    },
+    {
+      "Id": 12,
+      "Name": "Bakırköy Dr. Sadi Konuk Eğitim ve Araştırma Hastanesi",
+      "Lat": 40.9963,
+      "Lng": 28.8628,
+      "Address": "Bakırköy",
+      "NodeId": "N13",
+      "IsOpen": true,
+      "TotalCapacity": 210,
+      "OccupiedBeds": 160
+    },
+    {
+      "Id": 13,
+      "Name": "Bağcılar Eğitim ve Araştırma Hastanesi",
+      "Lat": 41.0315,
+      "Lng": 28.8726,
+      "Address": "Bağcılar",
+      "NodeId": "N15",
+      "IsOpen": true,
+      "TotalCapacity": 200,
+      "OccupiedBeds": 155
+    },
+    {
+      "Id": 14,
+      "Name": "Prof. Dr. Cemil Taşcıoğlu Şehir Hastanesi (Okmeydanı)",
+      "Lat": 41.0616,
+      "Lng": 28.9721,
+      "Address": "Şişli",
+      "NodeId": "N11",
+      "IsOpen": true,
+      "TotalCapacity": 250,
+      "OccupiedBeds": 190
+    },
+    {
+      "Id": 15,
+      "Name": "Şişli Hamidiye Etfal EAH (Seyrantepe)",
+      "Lat": 41.1014,
+      "Lng": 28.9962,
+      "Address": "Sarıyer",
+      "NodeId": "N16",
+      "IsOpen": true,
+      "TotalCapacity": 210,
+      "OccupiedBeds": 145
+    },
+    {
+      "Id": 16,
+      "Name": "Gaziosmanpaşa Eğitim ve Araştırma Hastanesi",
+      "Lat": 41.0672,
+      "Lng": 28.9114,
+      "Address": "Gaziosmanpaşa",
+      "NodeId": "N17",
+      "IsOpen": true,
+      "TotalCapacity": 180,
+      "OccupiedBeds": 125
+    },
+    {
+      "Id": 17,
+      "Name": "Beylikdüzü Devlet Hastanesi",
+      "Lat": 41.0086,
+      "Lng": 28.6479,
+      "Address": "Beylikdüzü",
+      "NodeId": "N18",
+      "IsOpen": true,
+      "TotalCapacity": 160,
+      "OccupiedBeds": 110
+    },
+    {
+      "Id": 18,
+      "Name": "Esenyurt Necmi Kadıoğlu Devlet Hastanesi",
+      "Lat": 41.0289,
+      "Lng": 28.6852,
+      "Address": "Esenyurt",
+      "NodeId": "N19",
+      "IsOpen": true,
+      "TotalCapacity": 170,
+      "OccupiedBeds": 130
+    }
+  ],
+  "Ambulances": [
+    {
+      "Id": 1,
+      "Code": "AMB-34-01",
+      "HomeHospitalId": 1,
+      "Lat": 40.9854,
+      "Lng": 29.0558,
+      "NodeId": "N1",
+      "IsAvailable": true,
+      "AssignedRequestId": null
+    },
+    {
+      "Id": 2,
+      "Code": "AMB-34-02",
+      "HomeHospitalId": 1,
+      "Lat": 40.9854,
+      "Lng": 29.0558,
+      "NodeId": "N1",
+      "IsAvailable": true,
+      "AssignedRequestId": null
+    },
+    {
+      "Id": 3,
+      "Code": "AMB-34-03",
+      "HomeHospitalId": 3,
+      "Lat": 40.9672,
+      "Lng": 29.1042,
+      "NodeId": "N2",
+      "IsAvailable": true,
+      "AssignedRequestId": null
+    },
+    {
+      "Id": 4,
+      "Code": "AMB-34-04",
+      "HomeHospitalId": 4,
+      "Lat": 41.0242,
+      "Lng": 29.0921,
+      "NodeId": "N3",
+      "IsAvailable": true,
+      "AssignedRequestId": null
+    },
+    {
+      "Id": 5,
+      "Code": "AMB-34-05",
+      "HomeHospitalId": 2,
+      "Lat": 41.0005,
+      "Lng": 29.0209,
+      "NodeId": "N4",
+      "IsAvailable": true,
+      "AssignedRequestId": null
+    },
+    {
+      "Id": 6,
+      "Code": "AMB-34-06",
+      "HomeHospitalId": 10,
+      "Lat": 41.1066,
+      "Lng": 28.7755,
+      "NodeId": "N14",
+      "IsAvailable": true,
+      "AssignedRequestId": null
+    },
+    {
+      "Id": 7,
+      "Code": "AMB-34-07",
+      "HomeHospitalId": 11,
+      "Lat": 41.019,
+      "Lng": 28.934,
+      "NodeId": "N12",
+      "IsAvailable": true,
+      "AssignedRequestId": null
+    },
+    {
+      "Id": 8,
+      "Code": "AMB-34-08",
+      "HomeHospitalId": 12,
+      "Lat": 40.9963,
+      "Lng": 28.8628,
+      "NodeId": "N13",
+      "IsAvailable": true,
+      "AssignedRequestId": null
+    },
+    {
+      "Id": 9,
+      "Code": "AMB-34-09",
+      "HomeHospitalId": 14,
+      "Lat": 41.0616,
+      "Lng": 28.9721,
+      "NodeId": "N11",
+      "IsAvailable": true,
+      "AssignedRequestId": null
+    },
+    {
+      "Id": 10,
+      "Code": "AMB-34-10",
+      "HomeHospitalId": 5,
+      "Lat": 40.9167,
+      "Lng": 29.1749,
+      "NodeId": "N6",
+      "IsAvailable": true,
+      "AssignedRequestId": null
+    }
+  ],
+  "Requests": []
+}
